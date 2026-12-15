@@ -12,7 +12,7 @@
 - 🐍 Passionate about **Python**, **Machine Learning**, and **Data Science**
 - 📍 Based in Tharad, Gujarat, India
 - 🌐 Portfolio: **[akshay-dhumda.vercel.app](https://akshay-dhumda.vercel.app/)**
-- 📄 Resume: **[View / Download Resume (PDF)](https://akshay-dhumda.vercel.app/resume.pdf)**
+- 📄 Resume: **[View / Download Resume (PDF)](https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf)**
 - 📫 Reach me at **akshaydhumda@gmail.com**
 
 ---
@@ -39,13 +39,42 @@
 
 ---
 
+### 📄 Resume Highlights
+
+> **[View / Download Full Resume (PDF)](https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf)**
+
+#### 💡 Professional Summary
+Aspiring Machine Learning Engineer and Information Technology student specializing in Python, Scikit-learn, OpenCV DNN, XGBoost, and full-stack ML deployment using FastAPI, Flask, and Streamlit. Experienced in building end-to-end systems across unsupervised anomaly detection, real-time computer vision, recommender engines, and numerical simulation.
+
+#### 🚀 Featured Projects
+- **[ThreatWatch - AI-Based Insider Threat Prediction System](https://github.com/Akshay2009-codder/Threatwatch)** ([Live](https://threatwatch-ai-two.vercel.app/)) · *Apr 2026*  
+  *Python, Scikit-learn, Pandas, NumPy, Joblib, React.js, Chart.js*  
+  Unsupervised Isolation Forest pipeline (100 estimators, 0.05 contamination) with a composite Insider Risk Index (0–100) and a React + Chart.js SOC dashboard built at SSIP Cell, GP Palanpur.
+- **[FaceIQ (Face-Analyzer) - Real-Time Age & Gender Detection](https://github.com/Akshay2009-codder/Face-analyzer)** ([Live](https://faceiq-ai.vercel.app/)) · *May 2026*  
+  *Python, Flask, OpenCV DNN, Caffe Models, Haar Cascade, WebRTC*  
+  Zero-install real-time vision web app using OpenCV Haar Cascade and dual pre-trained Caffe CNN models (`age_net` and `gender_net`) behind a Flask `POST /predict` API.
+- **[Virtual Circuit Builder - 3D Electronics Lab & MNA Simulator](https://github.com/Akshay2009-codder/Virtual-Circuit-Builder-)** ([Live](https://virtual-circuit-builder-pi.vercel.app/)) · *Jul 2026 – Nov 2026*  
+  *Python, NumPy, Flask, SQLAlchemy, React.js, Three.js, Pytest, Docker*  
+  Full-stack 3D electronics & IoT lab with a NumPy Modified Nodal Analysis (MNA) sparse-matrix solver, JWT-authenticated Flask-SQLAlchemy APIs, and a React + Three.js 3D editor.
+
+#### 🏆 Achievements & Technical Activities
+- **SSIP Cell Innovation Builder** — Secured **1st Rank in IT Category (3.0)** at Government Polytechnic Palanpur (*"New Palanpur for New India 4.0"*) for ThreatWatch.
+- **Python & Algorithmic Problem Solving** — Built modular OOP, Pandas preprocessing, and LeetCode repositories ([akshay-python-work](https://github.com/Akshay2009-codder/akshay-python-work), [machine-lerning-practice-codes-](https://github.com/Akshay2009-codder/machine-lerning-practice-codes-)).
+- **Smart India Hackathon (SIH) 2026** — Participant *(Result awaited)*.
+- **Training** — *AI Data Science & Agentic Systems* (BharatCares, with IBM), 15–30 June 2026.
+
+#### 🎓 Education
+- **Diploma in Information Technology** · *Ongoing (Sem 6, 2026)* — Government Polytechnic Palanpur, Gujarat | LastSem SPI: **9.12** | CGPA: **8.83**
+
+---
+
 ### 🤝 Connect With Me
 
 <p align="left">
   <a href="https://akshay-dhumda.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://akshay-dhumda.vercel.app/resume.pdf">
+  <a href="https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
   <a href="mailto:akshaydhumda@gmail.com">
