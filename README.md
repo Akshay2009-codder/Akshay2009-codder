@@ -12,7 +12,7 @@
 - 🐍 Passionate about **Python**, **Machine Learning**, and **Data Science**
 - 📍 Based in Tharad, Gujarat, India
 - 🌐 Portfolio: **[akshay-dhumda.vercel.app](https://akshay-dhumda.vercel.app/)**
-- 📄 Resume: **[View / Download Resume (PDF)](https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf)**
+- 📄 Resume: **[View / Download Resume (PDF)](https://akshay-dhumda.vercel.app/resume.pdf)**
 - 📫 Reach me at **akshaydhumda@gmail.com**
 
 ---
@@ -41,7 +41,7 @@
 
 ### 📄 Resume Highlights
 
-> **[View / Download Full Resume (PDF)](https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf)**
+> **[View / Download Full Resume (PDF)](https://akshay-dhumda.vercel.app/resume.pdf)**
 
 #### 💡 Professional Summary
 Aspiring Machine Learning Engineer and Information Technology student specializing in Python, Scikit-learn, OpenCV DNN, XGBoost, and full-stack ML deployment using FastAPI, Flask, and Streamlit. Experienced in building end-to-end systems across unsupervised anomaly detection, real-time computer vision, recommender engines, and numerical simulation.
@@ -74,7 +74,7 @@ Aspiring Machine Learning Engineer and Information Technology student specializi
   <a href="https://akshay-dhumda.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/Akshay2009-codder/Akshay2009-codder/blob/main/resume.pdf">
+  <a href="https://akshay-dhumda.vercel.app/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
   <a href="mailto:akshaydhumda@gmail.com">
