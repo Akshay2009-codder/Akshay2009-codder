@@ -12,7 +12,7 @@
 - 🐍 Passionate about **Python**, **Machine Learning**, and **Data Science**
 - 📍 Based in Tharad, Gujarat, India
 - 🌐 Portfolio: **[akshay-dhumda.vercel.app](https://akshay-dhumda.vercel.app/)**
-- 📄 Resume: **[View / Download Resume (PDF)](https://akshay-dhumda.vercel.app/Akshay_Dhumda_ML_Engineer_Resume.pdf)**
+- 📄 Resume: **[View / Download Resume (PDF)](https://akshay-dhumda.vercel.app/resume.pdf)**
 - 📫 Reach me at **akshaydhumda@gmail.com**
 
 ---
@@ -45,7 +45,7 @@
   <a href="https://akshay-dhumda.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://akshay-dhumda.vercel.app/Akshay_Dhumda_ML_Engineer_Resume.pdf">
+  <a href="https://akshay-dhumda.vercel.app/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
   <a href="mailto:akshaydhumda@gmail.com">
