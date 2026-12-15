@@ -64,7 +64,7 @@ Aspiring Machine Learning Engineer and Information Technology student specializi
 - **Training** — *AI Data Science & Agentic Systems* (BharatCares, with IBM), 15–30 June 2026.
 
 #### 🎓 Education
-- **Diploma in Information Technology** · *Ongoing (Sem 6, 2026)* — Government Polytechnic Palanpur, Gujarat | LastSem SPI: **9.12** | CGPA: **8.83**
+- **Diploma in Information Technology** · *Ongoing (Sem 6, 2026)* — Government Polytechnic Palanpur, Gujarat | CGPA: **8.83**
 
 ---
 
